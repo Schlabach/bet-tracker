@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bet Tracker</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🏈 Bet Tracker 🏈</h1>
+
+    <section>
+      <label for="filter">Filter by person:</label>
+      <select id="filter" onchange="renderBets()">
+        <option value="all">All</option>
+      </select>
+      <ul id="bets-list"></ul>
+    </section>
+
+    <section id="add-bet-section">
+      <h2>Add a Bet</h2>
+      <form id="bet-form">
+        <input
+          type="text"
+          id="person"
+          required
+          placeholder="Name 1 (e.g. John)"
+        />
+        <input
+          type="text"
+          id="against"
+          required
+          placeholder="Name 2 (e.g. Bob)"
+        />
+        <input
+          type="text"
+          id="description"
+          required
+          placeholder="Prize (e.g. Lunch)"
+        />
+        <input
+          type="text"
+          id="target"
+          required
+          placeholder="Bet (e.g. Rodgers 30 TDs)"
+        />
+        <input
+          type="text"
+          id="current"
+          required
+          placeholder="Current Progress (e.g. 9 wins)"
+        />
+        <button type="submit">Add Bet</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
